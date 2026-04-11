@@ -8754,7 +8754,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "01fda076-3673-41ae-b0b7-dccf8996aa9e")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR029"
 			(at 127 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -8815,7 +8815,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "#PWR031")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -8832,7 +8832,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "03eb0a73-68a2-4eaa-a210-fc99ab7f04f1")
-		(property "Reference" "#PWR039"
+		(property "Reference" "#PWR040"
 			(at 218.44 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -8892,7 +8892,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "#PWR039")
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -8909,7 +8909,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "06c0c5c0-ea78-4941-bcc9-db5f4400d50a")
-		(property "Reference" "C19"
+		(property "Reference" "C5"
 			(at 71.374 163.322 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9017,7 +9017,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "C19")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -9392,7 +9392,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1aad7b67-45e6-4d5c-b720-0a7042513ea3")
-		(property "Reference" "R7"
+		(property "Reference" "R9"
 			(at 128.27 94.488 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9498,7 +9498,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "R7")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -9515,7 +9515,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1c970a1a-2163-41f7-86f2-fbe3d01dde06")
-		(property "Reference" "#PWR040"
+		(property "Reference" "#PWR08"
 			(at 29.21 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -9576,7 +9576,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "#PWR040")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -9594,7 +9594,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1cb76ccd-635b-47ba-a562-65038a591050")
-		(property "Reference" "R17"
+		(property "Reference" "R12"
 			(at 215.9 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9702,7 +9702,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "R17")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -9720,7 +9720,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1cfde4e9-983f-4e97-a0d1-70c1bdd76442")
-		(property "Reference" "R18"
+		(property "Reference" "R6"
 			(at 118.11 109.2199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9828,7 +9828,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "R18")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -9846,7 +9846,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1eebb852-41a9-4480-9cb6-d6117f29cb2e")
-		(property "Reference" "R6"
+		(property "Reference" "R7"
 			(at 123.19 72.39 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9952,7 +9952,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "R6")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -9970,7 +9970,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2406cb5f-a414-47d4-b61e-b464a8f431fb")
-		(property "Reference" "C9"
+		(property "Reference" "C10"
 			(at 116.84 86.106 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10076,7 +10076,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "C9")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -10093,7 +10093,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "25793174-f379-416d-ab01-16060b1f1e6c")
-		(property "Reference" "SW3"
+		(property "Reference" "SW2"
 			(at 152.4 189.738 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10200,7 +10200,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "SW3")
+					(reference "SW2")
 					(unit 1)
 				)
 			)
@@ -10217,7 +10217,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2598d94e-6c5b-4180-b825-ba606364d16e")
-		(property "Reference" "C15"
+		(property "Reference" "C16"
 			(at 152.654 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10325,7 +10325,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "C15")
+					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -10343,7 +10343,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "29fcb757-8493-45a7-8fae-c5580df48a05")
-		(property "Reference" "C8"
+		(property "Reference" "C7"
 			(at 100.33 185.4199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10451,7 +10451,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "C8")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -10468,7 +10468,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2ba08ed2-6701-4e05-bda0-8267cf74ece5")
-		(property "Reference" "C6"
+		(property "Reference" "C8"
 			(at 112.014 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10576,7 +10576,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "C6")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -10593,7 +10593,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "302a24fd-793e-4eca-91da-efd3e445e413")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR032"
 			(at 146.05 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -10653,7 +10653,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "#PWR021")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -11390,7 +11390,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4bca01a6-653a-4a1a-8b31-0f83bb676cb1")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR025"
 			(at 110.49 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -11451,7 +11451,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "#PWR023")
+					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -11469,7 +11469,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4bfd01e4-9799-49e3-90ab-54359656390a")
-		(property "Reference" "C7"
+		(property "Reference" "C9"
 			(at 108.966 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11577,7 +11577,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "C7")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -11847,7 +11847,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "55c7a169-c302-46fa-8a4a-2108de9948c8")
-		(property "Reference" "#PWR036"
+		(property "Reference" "#PWR037"
 			(at 179.07 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -11908,7 +11908,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "#PWR036")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -11926,7 +11926,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "568dc979-1743-42ee-8ca6-e216db3167bb")
-		(property "Reference" "C10"
+		(property "Reference" "C11"
 			(at 116.84 96.266 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12032,7 +12032,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "C10")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -12049,7 +12049,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "58f7a54f-b9ae-4021-9a27-afce5e151298")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR028"
 			(at 121.92 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -12109,7 +12109,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "#PWR07")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -12285,7 +12285,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5c2a61bb-c94d-46d0-98b4-5faa59224da5")
-		(property "Reference" "C11"
+		(property "Reference" "C12"
 			(at 123.444 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12393,7 +12393,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "C11")
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -12672,7 +12672,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "62aeab16-c1a9-4ab9-aec4-b00690604eac")
-		(property "Reference" "C12"
+		(property "Reference" "C14"
 			(at 133.604 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12780,7 +12780,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "C12")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -12875,7 +12875,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6891af13-cf35-4cd2-ad6f-6371b2b3a09a")
-		(property "Reference" "C14"
+		(property "Reference" "C15"
 			(at 143.764 54.61 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12983,7 +12983,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "C14")
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -13126,7 +13126,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6a531f58-b7dd-4260-92ac-8fddbbfe9d83")
-		(property "Reference" "C18"
+		(property "Reference" "C20"
 			(at 249.174 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13234,7 +13234,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "C18")
+					(reference "C20")
 					(unit 1)
 				)
 			)
@@ -13394,7 +13394,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6f19dfa9-ed28-407d-87db-7f0a5070e30b")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR023"
 			(at 109.22 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -13454,7 +13454,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "#PWR024")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -13549,7 +13549,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "71a8f7f0-02b7-4d54-8c73-f3512b93bb34")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR07"
 			(at 29.21 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -13609,7 +13609,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "#PWR08")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -13626,7 +13626,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "760888d4-a955-472f-a138-0c275e6b10ec")
-		(property "Reference" "R16"
+		(property "Reference" "R11"
 			(at 214.63 114.046 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13732,7 +13732,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "R16")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -13829,7 +13829,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7f9eab80-bece-4f64-a13b-60d91bc66961")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR024"
 			(at 109.22 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -13890,7 +13890,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "#PWR025")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -13907,7 +13907,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "84af6014-01f7-477c-a8cc-1b972ff73ad5")
-		(property "Reference" "C21"
+		(property "Reference" "C6"
 			(at 84.328 158.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14015,7 +14015,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "C21")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -14196,7 +14196,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8d096847-409c-4a42-8ccf-c05dddc50bb9")
-		(property "Reference" "C16"
+		(property "Reference" "C17"
 			(at 172.466 57.15 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14304,7 +14304,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "C16")
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -14936,7 +14936,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a0d86878-aba7-4ae2-aa2d-1c3febe515e2")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR031"
 			(at 132.08 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -14997,7 +14997,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "#PWR030")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -15014,7 +15014,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a20ba74b-8a02-48fe-b088-778f4e01b13a")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR033"
 			(at 146.05 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -15075,7 +15075,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "#PWR022")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -15173,7 +15173,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a60f8455-bd00-4f40-be7a-b828cf8dde0f")
-		(property "Reference" "C20"
+		(property "Reference" "C19"
 			(at 239.014 84.074 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15281,7 +15281,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "C20")
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -15651,7 +15651,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a922db16-0349-4ff5-b612-6178b5c10afa")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR027"
 			(at 115.57 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -15712,7 +15712,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "#PWR029")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -15890,7 +15890,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aa98e050-e5ae-4a0c-8262-d31d66c6f24d")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR021"
 			(at 101.6 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -15950,7 +15950,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "#PWR027")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -16046,7 +16046,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b169a793-a416-48d3-a42d-e0665a734880")
-		(property "Reference" "R8"
+		(property "Reference" "R10"
 			(at 180.848 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16154,7 +16154,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "R8")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -16585,7 +16585,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b758eafc-3ce1-448c-bf07-78bd7daea2ef")
-		(property "Reference" "R19"
+		(property "Reference" "R8"
 			(at 125.73 109.2199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16693,7 +16693,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "R19")
+					(reference "R8")
 					(unit 1)
 				)
 			)
@@ -16858,7 +16858,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bd5d1a0b-aa86-4410-9564-f71ecadc6b9f")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR034"
 			(at 158.75 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -16919,7 +16919,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "#PWR033")
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -17138,7 +17138,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c46bf69e-58e0-4447-943d-d0de0b50f4db")
-		(property "Reference" "C17"
+		(property "Reference" "C18"
 			(at 177.8 41.402 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17246,7 +17246,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "C17")
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -17263,7 +17263,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c8461487-3d0e-45f2-9684-556525b47159")
-		(property "Reference" "#PWR045"
+		(property "Reference" "#PWR043"
 			(at 246.38 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -17323,7 +17323,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "#PWR045")
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -17903,7 +17903,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d77d910b-a016-4ce0-ad5a-26325473cab8")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR036"
 			(at 179.07 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -17964,7 +17964,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "#PWR035")
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -17981,7 +17981,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d833ffa5-1906-4619-a658-bfe1567c6e38")
-		(property "Reference" "#PWR038"
+		(property "Reference" "#PWR039"
 			(at 209.55 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -18041,7 +18041,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "#PWR038")
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -18058,7 +18058,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e078d1cb-a6d5-4594-bf99-b7995fc30095")
-		(property "Reference" "#PWR044"
+		(property "Reference" "#PWR042"
 			(at 243.84 105.41 0)
 			(hide yes)
 			(show_name no)
@@ -18119,7 +18119,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "#PWR044")
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -18137,7 +18137,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e39585ee-ebc6-419c-98cf-342e4fd99bbb")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR038"
 			(at 182.88 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -18198,7 +18198,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "#PWR037")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -18216,7 +18216,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e5455a68-28ab-40b2-8d75-fb67b29e398a")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR022"
 			(at 104.14 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -18277,7 +18277,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "#PWR028")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -18499,7 +18499,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ea4b6713-fd7e-472c-9c3a-532ce63f4e19")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR030"
 			(at 129.54 184.15 0)
 			(hide yes)
 			(show_name no)
@@ -18559,7 +18559,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "#PWR032")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -19392,7 +19392,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f8b5b502-7a45-482a-80df-cd2c99bda524")
-		(property "Reference" "R9"
+		(property "Reference" "R2"
 			(at 50.038 183.896 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19500,7 +19500,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "R9")
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -19517,7 +19517,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ff538afc-4bad-4375-8c1f-42b43b556787")
-		(property "Reference" "#PWR034"
+		(property "Reference" "#PWR035"
 			(at 170.18 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -19577,7 +19577,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "#PWR034")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
