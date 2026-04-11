@@ -5856,12 +5856,20 @@
 		(uuid "178edc26-543c-41e3-82af-b18434985736")
 	)
 	(no_connect
+		(at 175.26 74.93)
+		(uuid "329e023f-bafd-4e98-a4fc-65b56a24d68a")
+	)
+	(no_connect
 		(at 139.7 120.65)
 		(uuid "39c9f2f9-6937-4355-a6be-5a2dce61765b")
 	)
 	(no_connect
 		(at 139.7 135.89)
 		(uuid "3a482804-72c1-4768-9feb-5e2318ed6699")
+	)
+	(no_connect
+		(at 175.26 80.01)
+		(uuid "48a8ca55-3d44-4e34-99e3-8557ac3044c7")
 	)
 	(no_connect
 		(at 139.7 95.25)
@@ -5888,12 +5896,20 @@
 		(uuid "70f180d2-5cfd-4d03-9455-d7dc2541ad5e")
 	)
 	(no_connect
+		(at 175.26 82.55)
+		(uuid "759c010d-a1ed-4590-b0fc-3c637f0e245e")
+	)
+	(no_connect
 		(at 139.7 123.19)
 		(uuid "7f15d6d8-f8ee-4a25-a08a-e241b27f4793")
 	)
 	(no_connect
 		(at 139.7 102.87)
 		(uuid "834d42a5-65d0-445e-9593-d508acbc23a6")
+	)
+	(no_connect
+		(at 139.7 133.35)
+		(uuid "9d8232d6-19c4-4f2c-bc29-d22f84adbfab")
 	)
 	(no_connect
 		(at 175.26 87.63)
@@ -5910,6 +5926,10 @@
 	(no_connect
 		(at 139.7 110.49)
 		(uuid "b4b36596-bea0-4d20-9e2d-98944676c68c")
+	)
+	(no_connect
+		(at 175.26 85.09)
+		(uuid "c9c32533-bddd-4326-859e-48577f9a14d2")
 	)
 	(no_connect
 		(at 139.7 125.73)
@@ -17545,6 +17565,86 @@
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
 					(reference "TP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 184.15 77.47 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "cfdbb20d-7c61-4498-841d-a78c48f0f4ad")
+		(property "Reference" "TP4"
+			(at 186.69 80.7719 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 181.61 79.5021 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+			(at 179.07 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 179.07 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 184.15 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d0b4fa4e-8a9b-40f8-b002-3fd7f2d23bf7")
+		)
+		(instances
+			(project "cnfx-dev-tof-1"
+				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
+					(reference "TP4")
 					(unit 1)
 				)
 			)
