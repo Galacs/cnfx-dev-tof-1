@@ -4,6 +4,12 @@
 	(generator_version "10.0")
 	(uuid "c9bacc37-7bb8-4e9d-a81a-c091fbc90c66")
 	(paper "A4")
+	(title_block
+		(title "CNFX Dev ToF 1")
+		(date "2026-04-11")
+		(rev "01")
+		(company "Rémi Ait-Younes")
+	)
 	(lib_symbols
 		(symbol "Connector:Conn_ARM_SWD_TagConnect_TC2030-NL"
 			(exclude_from_sim no)
