@@ -5514,10 +5514,22 @@
 		(uuid "0335f403-3247-4a74-a122-2c6768e464e2")
 	)
 	(junction
+		(at 54.61 175.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "075b6edf-83f2-4277-ae53-4cc8a010784f")
+	)
+	(junction
 		(at 111.76 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0be6449c-79ba-4dd5-89ab-129f5d85a595")
+	)
+	(junction
+		(at 71.12 154.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0fe478dc-45f5-4e3d-8299-09c9e5757ad2")
 	)
 	(junction
 		(at 104.14 157.48)
@@ -5554,12 +5566,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1bf57b14-2833-45a1-b4b7-6e4bfe413288")
-	)
-	(junction
-		(at 54.61 175.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "23c493c1-3f19-4624-afda-bedd1b5b6282")
 	)
 	(junction
 		(at 59.69 180.34)
@@ -5730,12 +5736,6 @@
 		(uuid "7afb7dfc-c0f7-42da-bcdd-d0a8b229d5c5")
 	)
 	(junction
-		(at 54.61 177.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7c613a95-e642-4867-97a7-7ca7d53ad0e3")
-	)
-	(junction
 		(at 170.18 45.72)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5758,12 +5758,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9e94cbbb-9e0f-411f-99ff-092ed63f3a0e")
-	)
-	(junction
-		(at 72.39 154.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a165bf38-a503-4d77-addf-f0d764b98188")
 	)
 	(junction
 		(at 157.48 63.5)
@@ -6195,16 +6189,6 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 177.8) (xy 54.61 179.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1ded8cef-98e2-4752-8982-98b3a2d5508d")
-	)
-	(wire
-		(pts
 			(xy 243.84 97.79) (xy 243.84 99.06)
 		)
 		(stroke
@@ -6442,16 +6426,6 @@
 			(type default)
 		)
 		(uuid "392f785b-cb7d-49d5-8ff5-45e98896f79f")
-	)
-	(wire
-		(pts
-			(xy 66.04 154.94) (xy 72.39 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "39474163-dcb2-422b-984b-86c8c37fbf07")
 	)
 	(wire
 		(pts
@@ -7235,7 +7209,7 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 154.94) (xy 76.2 154.94)
+			(xy 66.04 154.94) (xy 71.12 154.94)
 		)
 		(stroke
 			(width 0)
@@ -7382,6 +7356,16 @@
 			(type default)
 		)
 		(uuid "9c9a5e62-f065-4409-a9bf-484205b385e1")
+	)
+	(wire
+		(pts
+			(xy 71.12 154.94) (xy 76.2 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0b3b0e4-6328-49b9-8c25-936f6c40ed99")
 	)
 	(wire
 		(pts
@@ -8155,7 +8139,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 186.69) (xy 54.61 187.96)
+			(xy 54.61 185.42) (xy 54.61 186.69)
 		)
 		(stroke
 			(width 0)
@@ -9096,6 +9080,86 @@
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
 					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 71.12 154.94 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0770caf2-665a-4b7f-9bf4-65b9bc1becd5")
+		(property "Reference" "TP1"
+			(at 73.66 151.6379 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 73.66 152.9079 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+			(at 76.2 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 71.12 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "53814b8f-edea-4089-b583-915ab926c8a7")
+		)
+		(instances
+			(project "cnfx-dev-tof-1"
+				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
+					(reference "TP1")
 					(unit 1)
 				)
 			)
@@ -11102,129 +11166,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 54.61 177.8 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3fc9d741-f85d-4b5e-8c14-575488950032")
-		(property "Reference" "TP1"
-			(at 55.626 179.832 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 56.6421 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "GLCS:TestPoint_Keystone_5015_Micro_Mini"
-			(at 54.61 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 54.61 182.88 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 54.61 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Basic" "X"
-			(at 54.61 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Part #" "C2906768"
-			(at 54.61 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Keystone"
-			(at 54.61 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" "5015"
-			(at 54.61 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e16d11d2-56be-407b-8c80-260aff1df644")
-		)
-		(instances
-			(project "cnfx-dev-tof-1"
-				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "TP1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3V3")
 		(at 69.85 177.8 0)
 		(unit 1)
@@ -12206,7 +12147,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5a8cd4f8-0f3d-4c25-91b9-7a86035c8f98")
-		(property "Reference" "TP3"
+		(property "Reference" "TP2"
 			(at 121.666 176.53 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12268,7 +12209,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "TP3")
+					(reference "TP2")
 					(unit 1)
 				)
 			)
@@ -15958,7 +15899,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 54.61 187.96 0)
+		(at 54.61 186.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15969,17 +15910,6 @@
 		(fields_autoplaced yes)
 		(uuid "ab3a10e9-a896-41af-8d39-85ee4f0c12a2")
 		(property "Reference" "#PWR015"
-			(at 54.61 194.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
 			(at 54.61 193.04 0)
 			(hide yes)
 			(show_name no)
@@ -15990,8 +15920,19 @@
 				)
 			)
 		)
+		(property "Value" "GND"
+			(at 54.61 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Footprint" ""
-			(at 54.61 187.96 0)
+			(at 54.61 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16002,7 +15943,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 54.61 187.96 0)
+			(at 54.61 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16013,7 +15954,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 54.61 187.96 0)
+			(at 54.61 186.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17455,129 +17396,6 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 72.39 154.94 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "cd44fd88-6318-42e3-818f-0b5ffca6fa8f")
-		(property "Reference" "TP2"
-			(at 70.104 149.606 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 74.93 152.9079 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "GLCS:TestPoint_Keystone_5015_Micro_Mini"
-			(at 77.47 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 77.47 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 72.39 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Basic" "X"
-			(at 72.39 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Part #" "C2906768"
-			(at 72.39 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Keystone"
-			(at 72.39 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" "5015"
-			(at 72.39 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ba17c010-f5d4-40a1-a33d-e5005258fe23")
-		)
-		(instances
-			(project "cnfx-dev-tof-1"
-				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "TP2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
 		(at 184.15 77.47 180)
 		(unit 1)
 		(body_style 1)
@@ -17588,7 +17406,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cfdbb20d-7c61-4498-841d-a78c48f0f4ad")
-		(property "Reference" "TP4"
+		(property "Reference" "TP3"
 			(at 186.69 80.7719 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17650,7 +17468,7 @@
 		(instances
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "TP4")
+					(reference "TP3")
 					(unit 1)
 				)
 			)
@@ -19382,7 +19200,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 54.61 182.88 0)
+		(at 54.61 181.61 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -19393,7 +19211,7 @@
 		(dnp no)
 		(uuid "f8b5b502-7a45-482a-80df-cd2c99bda524")
 		(property "Reference" "R2"
-			(at 50.038 183.896 0)
+			(at 50.038 182.626 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19404,7 +19222,7 @@
 			)
 		)
 		(property "Value" "5k1"
-			(at 50.038 186.436 0)
+			(at 50.038 185.166 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19415,7 +19233,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 56.388 182.88 90)
+			(at 56.388 181.61 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19426,7 +19244,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 54.61 182.88 0)
+			(at 54.61 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19437,7 +19255,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 54.61 182.88 0)
+			(at 54.61 181.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19448,7 +19266,7 @@
 			)
 		)
 		(property "Manufacturer" "Uniroyal Elec"
-			(at 54.61 182.88 90)
+			(at 54.61 181.61 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19459,7 +19277,7 @@
 			)
 		)
 		(property "Manufacturer Part Number" "0402WGF5101TCE"
-			(at 54.61 182.88 90)
+			(at 54.61 181.61 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19470,7 +19288,7 @@
 			)
 		)
 		(property "Basic" "Y"
-			(at 54.61 182.88 90)
+			(at 54.61 181.61 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19481,7 +19299,7 @@
 			)
 		)
 		(property "JLCPCB Part #" "C25905"
-			(at 54.61 182.88 90)
+			(at 54.61 181.61 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
