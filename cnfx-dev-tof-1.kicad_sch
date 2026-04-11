@@ -2661,6 +2661,129 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Mechanical:MountingHole_Pad"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole_Pad"
+				(at 0 4.445 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole with connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*Pad*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_Pad_0_1"
+				(circle
+					(center 0 1.27)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "MountingHole_Pad_1_1"
+				(pin input line
+					(at 0 -2.54 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Regulator_Linear:HT75xx-1-SOT89"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -3640,6 +3763,18 @@
 		(uuid "09ff92f9-38ab-41dd-a6c7-efb18d34cbba")
 	)
 	(rectangle
+		(start 17.78 120.65)
+		(end 39.37 140.97)
+		(stroke
+			(width 0)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "0fad7ed5-18ac-40a8-9bbb-e61c24753d64")
+	)
+	(rectangle
 		(start 17.78 167.64)
 		(end 62.23 194.31)
 		(stroke
@@ -3686,6 +3821,18 @@
 			)
 		)
 		(uuid "9545c68f-c265-4591-8efc-78dce99209be")
+	)
+	(text "Mounting"
+		(exclude_from_sim no)
+		(at 26.416 136.906 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+				(thickness 0.508)
+				(bold yes)
+			)
+		)
+		(uuid "ab345c46-b228-4f10-8591-07dfdf2f27c3")
 	)
 	(text "Buttons"
 		(exclude_from_sim no)
@@ -3741,6 +3888,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1041e34e-6175-474e-b566-875e4a8242c1")
+	)
+	(junction
+		(at 29.21 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "11de5763-3596-48f2-bfb9-b327e0133300")
 	)
 	(junction
 		(at 116.84 153.67)
@@ -4342,6 +4495,16 @@
 	)
 	(wire
 		(pts
+			(xy 35.56 132.08) (xy 35.56 133.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31edd946-0033-402e-a650-6024ad8bb202")
+	)
+	(wire
+		(pts
 			(xy 102.87 72.39) (xy 102.87 77.47)
 		)
 		(stroke
@@ -4429,6 +4592,16 @@
 			(type default)
 		)
 		(uuid "45558290-037d-4139-8d21-c0ddf70898a3")
+	)
+	(wire
+		(pts
+			(xy 29.21 132.08) (xy 35.56 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ab9740d-6970-46ea-8ae2-bfb06575216b")
 	)
 	(wire
 		(pts
@@ -4622,6 +4795,16 @@
 	)
 	(wire
 		(pts
+			(xy 24.13 132.08) (xy 24.13 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6fc1c8ca-5c33-4985-98fe-b9e457fd0f02")
+	)
+	(wire
+		(pts
 			(xy 173.99 102.87) (xy 166.37 102.87)
 		)
 		(stroke
@@ -4802,6 +4985,16 @@
 	)
 	(wire
 		(pts
+			(xy 29.21 132.08) (xy 29.21 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "908659c0-3f35-4e07-b8f8-50d8e96a6c06")
+	)
+	(wire
+		(pts
 			(xy 109.22 173.99) (xy 105.41 173.99)
 		)
 		(stroke
@@ -4909,6 +5102,16 @@
 			(type default)
 		)
 		(uuid "a17f6128-9584-4fdf-bc21-16c5d253b63a")
+	)
+	(wire
+		(pts
+			(xy 24.13 132.08) (xy 29.21 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a41ebc27-b15a-40ec-95dc-bcfab6642cb3")
 	)
 	(wire
 		(pts
@@ -5723,6 +5926,84 @@
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
 					(reference "#PWR031")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 29.21 128.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "06e75e9f-ce22-4c51-8f8b-bc78fbce2130")
+		(property "Reference" "H2"
+			(at 27.94 123.444 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 33.02 127 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 29.21 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 29.21 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 29.21 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ec575f86-5b93-4fba-9dff-d297519c6d6d")
+		)
+		(instances
+			(project "cnfx-dev-tof-1"
+				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
+					(reference "H2")
 					(unit 1)
 				)
 			)
@@ -7238,6 +7519,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 35.56 133.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4bca01a6-653a-4a1a-8b31-0f83bb676cb1")
+		(property "Reference" "#PWR023"
+			(at 35.56 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 35.306 137.922 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 35.56 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 35.56 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 35.56 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3e14eea1-e30c-48d3-b5fb-826178d6289f")
+		)
+		(instances
+			(project "cnfx-dev-tof-1"
+				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
+					(reference "#PWR023")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 102.87 67.31 0)
 		(mirror y)
@@ -8359,6 +8718,84 @@
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
 					(reference "C12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole_Pad")
+		(at 24.13 128.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6795f367-554e-499a-a25f-92647bd768cb")
+		(property "Reference" "H1"
+			(at 22.86 123.444 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole_Pad"
+			(at 27.94 127 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_Pad_Via"
+			(at 24.13 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 24.13 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole with connection"
+			(at 24.13 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2660245d-f48b-4017-affd-6a24c33865ae")
+		)
+		(instances
+			(project "cnfx-dev-tof-1"
+				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
+					(reference "H1")
 					(unit 1)
 				)
 			)
