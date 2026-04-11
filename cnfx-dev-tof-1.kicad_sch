@@ -5514,12 +5514,6 @@
 		(uuid "0be6449c-79ba-4dd5-89ab-129f5d85a595")
 	)
 	(junction
-		(at 78.74 154.94)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1041e34e-6175-474e-b566-875e4a8242c1")
-	)
-	(junction
 		(at 104.14 157.48)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5610,6 +5604,12 @@
 		(uuid "3e2a7a0f-78d3-4073-919c-03de6c98cd69")
 	)
 	(junction
+		(at 76.2 154.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "476a9fad-b6ea-41c2-926f-12f55ab48841")
+	)
+	(junction
 		(at 60.96 125.73)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5694,6 +5694,12 @@
 		(uuid "6ff826a6-261b-4806-9134-542fbdfdc225")
 	)
 	(junction
+		(at 81.28 154.94)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "702cfe6a-1286-44db-aa5a-d225965641c9")
+	)
+	(junction
 		(at 104.14 181.61)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5734,6 +5740,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8ec2d9b2-8c27-4cd7-ade2-c3b37b72c5bf")
+	)
+	(junction
+		(at 78.74 165.1)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "95b3bc43-60e4-4bcc-8b5c-30b92ffbdf6e")
 	)
 	(junction
 		(at 127 181.61)
@@ -6177,16 +6189,6 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 154.94) (xy 83.82 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "221ccfa5-1c72-4243-88db-2492b6fa5758")
-	)
-	(wire
-		(pts
 			(xy 123.19 181.61) (xy 124.46 181.61)
 		)
 		(stroke
@@ -6557,6 +6559,16 @@
 	)
 	(wire
 		(pts
+			(xy 78.74 165.1) (xy 78.74 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4cde7b78-a1b9-47b6-8624-e148a856c7e2")
+	)
+	(wire
+		(pts
 			(xy 109.22 50.8) (xy 109.22 52.07)
 		)
 		(stroke
@@ -6837,6 +6849,16 @@
 	)
 	(wire
 		(pts
+			(xy 81.28 154.94) (xy 81.28 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e3a6a89-f376-4dc6-abac-652a78b917f3")
+	)
+	(wire
+		(pts
 			(xy 134.62 130.81) (xy 139.7 130.81)
 		)
 		(stroke
@@ -6967,6 +6989,16 @@
 	)
 	(wire
 		(pts
+			(xy 76.2 154.94) (xy 81.28 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a7600a9-efc0-4e17-b7af-3a81d0d4062e")
+	)
+	(wire
+		(pts
 			(xy 44.45 182.88) (xy 46.99 182.88)
 		)
 		(stroke
@@ -6984,16 +7016,6 @@
 			(type default)
 		)
 		(uuid "7cf84b08-8494-4dbf-a655-0f7700e6e1e6")
-	)
-	(wire
-		(pts
-			(xy 78.74 154.94) (xy 78.74 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7e316a8d-e415-47c7-a0c3-2a610f1f5b74")
 	)
 	(wire
 		(pts
@@ -7024,6 +7046,16 @@
 			(type default)
 		)
 		(uuid "835bacd8-845e-42a1-80ee-4feb986cec09")
+	)
+	(wire
+		(pts
+			(xy 81.28 163.83) (xy 81.28 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8382e70d-26fe-4b2b-be00-c61b3dd66ee8")
 	)
 	(wire
 		(pts
@@ -7097,6 +7129,16 @@
 	)
 	(wire
 		(pts
+			(xy 76.2 154.94) (xy 76.2 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8af05b30-3af9-4c23-a0f2-37cab2adeb11")
+	)
+	(wire
+		(pts
 			(xy 157.48 63.5) (xy 154.94 63.5)
 		)
 		(stroke
@@ -7167,7 +7209,7 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 154.94) (xy 78.74 154.94)
+			(xy 72.39 154.94) (xy 76.2 154.94)
 		)
 		(stroke
 			(width 0)
@@ -8027,6 +8069,16 @@
 	)
 	(wire
 		(pts
+			(xy 78.74 165.1) (xy 76.2 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e62b072b-0575-4b2d-ba3b-cc4b077a0aae")
+	)
+	(wire
+		(pts
 			(xy 133.35 72.39) (xy 139.7 72.39)
 		)
 		(stroke
@@ -8147,7 +8199,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 163.83) (xy 78.74 165.1)
+			(xy 76.2 163.83) (xy 76.2 165.1)
 		)
 		(stroke
 			(width 0)
@@ -8184,6 +8236,16 @@
 			(type default)
 		)
 		(uuid "f2e09b2b-fd8e-40ef-8fb6-f7e1b340c32f")
+	)
+	(wire
+		(pts
+			(xy 81.28 154.94) (xy 83.82 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f49558b7-525f-48a1-8039-7e257bf60140")
 	)
 	(wire
 		(pts
@@ -8224,6 +8286,16 @@
 			(type default)
 		)
 		(uuid "f851197c-09d2-4aa5-866f-d611e6720ada")
+	)
+	(wire
+		(pts
+			(xy 81.28 165.1) (xy 78.74 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f953a511-2cab-4479-96e4-f400cc6956ab")
 	)
 	(wire
 		(pts
@@ -8795,6 +8867,131 @@
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
 					(reference "#PWR039")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 76.2 160.02 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "06c0c5c0-ea78-4941-bcc9-db5f4400d50a")
+		(property "Reference" "C19"
+			(at 71.374 163.322 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10u"
+			(at 71.374 165.862 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 77.1652 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 76.2 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 76.2 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Basic" "Y"
+			(at 76.2 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C440198"
+			(at 76.2 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 76.2 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "GRM21BR61H106KE43L"
+			(at 76.2 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d471af3e-e8d8-45f9-ad70-06adbfeb99a0")
+		)
+		(pin "1"
+			(uuid "b60d577e-8565-47f4-a50c-c55adceac919")
+		)
+		(instances
+			(project "cnfx-dev-tof-1"
+				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -11371,10 +11568,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "5153cfc7-5dbc-4f2a-a1f8-6b92b20a128b")
 		(property "Reference" "R4"
-			(at 68.58 158.7499 0)
+			(at 68.072 157.988 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11385,7 +11581,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 68.58 161.2899 0)
+			(at 68.072 160.528 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12894,6 +13090,131 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 246.38 92.71 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6a531f58-b7dd-4260-92ac-8fddbbfe9d83")
+		(property "Reference" "C18"
+			(at 249.174 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10u"
+			(at 249.174 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 247.3452 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 246.38 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Basic" "Y"
+			(at 246.38 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C440198"
+			(at 246.38 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 246.38 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "GRM21BR61H106KE43L"
+			(at 246.38 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "19a2331b-6554-4a28-9152-812c8da4965e")
+		)
+		(pin "1"
+			(uuid "8f8b6ab2-b890-47c5-9de0-75591b59abe5")
+		)
+		(instances
+			(project "cnfx-dev-tof-1"
+				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
+					(reference "C18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Interface_CAN_LIN:SN65HVD230")
 		(at 36.83 125.73 0)
 		(unit 1)
@@ -13544,6 +13865,131 @@
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
 					(reference "#PWR025")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 81.28 160.02 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "84af6014-01f7-477c-a8cc-1b972ff73ad5")
+		(property "Reference" "C21"
+			(at 84.328 158.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10u"
+			(at 84.328 161.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 82.2452 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 81.28 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 81.28 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Basic" "Y"
+			(at 81.28 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part #" "C440198"
+			(at 81.28 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 81.28 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "GRM21BR61H106KE43L"
+			(at 81.28 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "39a631b4-331a-4ecd-91cf-f8e95c4203aa")
+		)
+		(pin "1"
+			(uuid "d95e3bd0-e576-41ec-912b-f8ed098b5c80")
+		)
+		(instances
+			(project "cnfx-dev-tof-1"
+				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -14248,132 +14694,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 78.74 160.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "99d6ff50-7db5-46b4-919c-42fbf10049d4")
-		(property "Reference" "C5"
-			(at 82.55 158.7499 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "22u"
-			(at 82.55 161.2899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 79.7052 163.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 78.74 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 78.74 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Basic" "Y"
-			(at 78.74 160.02 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Part #" "C45783"
-			(at 78.74 160.02 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics "
-			(at 78.74 160.02 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" "CL21A226MAQNNNE"
-			(at 78.74 160.02 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "1b5ad8c9-8c18-4370-a315-731155e565a9")
-		)
-		(pin "1"
-			(uuid "03a534a8-80d5-4d46-a6c5-a7b2455735a3")
-		)
-		(instances
-			(project "cnfx-dev-tof-1"
-				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "C5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 29.21 170.18 0)
 		(unit 1)
@@ -14730,131 +15050,6 @@
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
 					(reference "#PWR022")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 246.38 92.71 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a23ea67c-05d9-43a6-ae83-45a49075c7da")
-		(property "Reference" "C21"
-			(at 249.174 91.44 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "4u7"
-			(at 249.174 93.98 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 247.3452 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 246.38 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 246.38 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Basic" "Y"
-			(at 246.38 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB Part #" "C23733"
-			(at 246.38 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Samsung Electro-Mechanics "
-			(at 246.38 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" "CL05A475MP5NRNC"
-			(at 246.38 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "c78cac37-222a-4a2c-a489-2d7c3071d7ee")
-		)
-		(pin "1"
-			(uuid "c9dc5b26-22cf-4c0a-8ff7-4323eecd3e0c")
-		)
-		(instances
-			(project "cnfx-dev-tof-1"
-				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -15581,7 +15776,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 78.74 165.1 0)
+		(at 78.74 166.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15592,7 +15787,7 @@
 		(fields_autoplaced yes)
 		(uuid "aa6fea6b-aabc-4aed-a2c0-349435460410")
 		(property "Reference" "#PWR019"
-			(at 78.74 171.45 0)
+			(at 78.74 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15603,7 +15798,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 78.74 170.18 0)
+			(at 78.74 171.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15614,7 +15809,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 78.74 165.1 0)
+			(at 78.74 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15625,7 +15820,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 78.74 165.1 0)
+			(at 78.74 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15636,7 +15831,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 78.74 165.1 0)
+			(at 78.74 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
