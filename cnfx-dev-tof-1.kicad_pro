@@ -416,7 +416,7 @@
         "uuid": "c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
       }
     ],
-    "used_designators": "H1-4,SW1-3,U1-4,JP1,TP1-4,R1-9,J1-5,D2-8,C1-17,Y1,FB1,#PWR1-6,#PWR9-39,#FLG1-3",
+    "used_designators": "H1-4,SW1-3,U1-5,JP1,TP1-4,R1-9,R16-17,J1-5,D2-8,C1-17,C20-21,Y1,FB1,#PWR1-6,#PWR9-39,#PWR41,#PWR44-45,#FLG1-3",
     "variants": []
   },
   "sheets": [
