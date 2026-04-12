@@ -7484,116 +7484,6 @@
 			)
 		)
 	)
-	(footprint "TestPoint:TestPoint_Pad_D2.0mm"
-		(layer "F.Cu")
-		(uuid "7f82d3b7-e439-4bff-af9d-061c4815aeec")
-		(at 167.8 77.2)
-		(descr "SMD pad as test Point, diameter 2.0mm")
-		(tags "test point SMD pad")
-		(property "Reference" "TP3"
-			(at 0 -1.998 0)
-			(layer "F.SilkS")
-			(uuid "cb4f9692-4218-4e4b-ab1b-3f08546feed9")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 0 2.05 0)
-			(layer "F.Fab")
-			(uuid "62019d1d-76c2-491f-8e07-bbb6d39e30fd")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "cb37d0bb-0095-4d75-8a23-6cb5b26f653d")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 0 0 0)
-			(unlocked yes)
-			(layer "F.Fab")
-			(hide yes)
-			(uuid "d3069b5d-778c-4ef4-942b-b73bdc957afb")
-			(effects
-				(font
-					(size 1.27 1.27)
-					(thickness 0.15)
-				)
-			)
-		)
-		(property ki_fp_filters "Pin* Test*")
-		(path "/cfdbb20d-7c61-4498-841d-a78c48f0f4ad")
-		(sheetname "/")
-		(sheetfile "cnfx-dev-tof-1.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1")
-			)
-		)
-		(attr exclude_from_bom)
-		(duplicate_pad_numbers_are_jumpers no)
-		(fp_circle
-			(center 0 0)
-			(end 0 1.2)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.SilkS")
-			(uuid "06786a7a-61b0-481c-97c6-7aa9db25e09c")
-		)
-		(fp_circle
-			(center 0 0)
-			(end 1.5 0)
-			(stroke
-				(width 0.05)
-				(type solid)
-			)
-			(fill no)
-			(layer "F.CrtYd")
-			(uuid "669da855-d6db-45c8-a3e7-35c8be5c9455")
-		)
-		(fp_text user "${REFERENCE}"
-			(at 0 -2 0)
-			(layer "F.Fab")
-			(uuid "a76770dd-a832-4fef-a90f-6b113c74ba06")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(pad "1" smd circle
-			(at 0 0)
-			(size 2 2)
-			(layers "F.Cu" "F.Mask")
-			(net "/XSHUT")
-			(pinfunction "1_1")
-			(pintype "passive")
-			(uuid "6d2ec64e-3208-4da3-9829-35869f62939c")
-		)
-		(embedded_fonts no)
-	)
 	(footprint "LED_SMD:LED_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "8056bf5e-f73b-47e9-a3b9-2f177b42847c")
@@ -12973,9 +12863,9 @@
 			(size 1.475 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/TOF_INT")
+			(net "unconnected-(U4-PA0-Pad10)")
 			(pinfunction "PA0_10")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "437901a1-5ade-43f1-8879-3eade5ae3715")
 		)
 		(pad "11" smd roundrect
@@ -12993,7 +12883,7 @@
 			(size 1.475 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/XSHUT")
+			(net "unconnected-(U4-PA2-Pad12)")
 			(pinfunction "PA2_12")
 			(pintype "bidirectional")
 			(uuid "639dfad1-8da1-4971-a908-e472ae51c398")
@@ -13123,9 +13013,9 @@
 			(size 1.475 0.3)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "/RGB")
+			(net "unconnected-(U4-PB12-Pad25)")
 			(pinfunction "PB12_25")
-			(pintype "bidirectional")
+			(pintype "bidirectional+no_connect")
 			(uuid "31448bf2-6836-4b21-9c7b-0e542886a662")
 		)
 		(pad "26" smd roundrect
@@ -13283,9 +13173,9 @@
 			(size 0.3 1.475)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U4-PB5-Pad41)")
+			(net "/XSHUT")
 			(pinfunction "PB5_41")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(uuid "7e8a705e-415f-4174-81eb-dddc8794a98f")
 		)
 		(pad "42" smd roundrect
@@ -13323,9 +13213,9 @@
 			(size 0.3 1.475)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U4-PB8-Pad45)")
+			(net "/TOF_INT")
 			(pinfunction "PB8_45")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(uuid "477f23c5-6c54-4855-b391-a4640804943c")
 		)
 		(pad "46" smd roundrect
@@ -13333,9 +13223,9 @@
 			(size 0.3 1.475)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
-			(net "unconnected-(U4-PB9-Pad46)")
+			(net "/RGB")
 			(pinfunction "PB9_46")
-			(pintype "bidirectional+no_connect")
+			(pintype "bidirectional")
 			(uuid "5995f07e-7da5-470e-8c20-b675dbbae6b6")
 		)
 		(pad "47" smd roundrect
@@ -13580,6 +13470,116 @@
 				(xyz 0 0 0)
 			)
 		)
+	)
+	(footprint "TestPoint:TestPoint_Pad_D2.0mm"
+		(layer "F.Cu")
+		(uuid "e23afaf1-0d83-497e-b828-1124af738173")
+		(at 137.05 81.2)
+		(descr "SMD pad as test Point, diameter 2.0mm")
+		(tags "test point SMD pad")
+		(property "Reference" "TP3"
+			(at 0 -1.998 0)
+			(layer "F.SilkS")
+			(uuid "3cab542b-c46a-4302-8e00-e77c2b8571ce")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 0 2.05 0)
+			(layer "F.Fab")
+			(uuid "c6875355-d2f0-4a37-85ec-43e02c91710a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f188c7f7-448b-4e17-a22d-6bf0d66c9cbc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3e33fc5b-b649-42f7-990d-c8d8a6d48a3e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "Pin* Test*")
+		(path "/53dfdc15-7144-4b6a-a3b3-3c7ec655f2fe")
+		(sheetname "/")
+		(sheetfile "cnfx-dev-tof-1.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
+		(attr exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 0 1.2)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "89500b99-b1de-4b8b-be40-7be264445077")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 1.5 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "afe89c56-b582-4a8c-ba5c-607910cd88a8")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 -2 0)
+			(layer "F.Fab")
+			(uuid "1af59a1a-fe5e-4ee9-aeb2-6819e1792ab0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" smd circle
+			(at 0 0)
+			(size 2 2)
+			(layers "F.Cu" "F.Mask")
+			(net "/XSHUT")
+			(pinfunction "1_1")
+			(pintype "passive")
+			(uuid "42691d6b-25f8-4e2a-9668-307341e1fc3e")
+		)
+		(embedded_fonts no)
 	)
 	(footprint "TestPoint:TestPoint_Pad_D2.0mm"
 		(layer "F.Cu")

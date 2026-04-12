@@ -5860,10 +5860,6 @@
 		(uuid "329e023f-bafd-4e98-a4fc-65b56a24d68a")
 	)
 	(no_connect
-		(at 139.7 120.65)
-		(uuid "39c9f2f9-6937-4355-a6be-5a2dce61765b")
-	)
-	(no_connect
 		(at 139.7 135.89)
 		(uuid "3a482804-72c1-4768-9feb-5e2318ed6699")
 	)
@@ -5888,10 +5884,6 @@
 		(uuid "5f8bdb63-0a9c-47ce-9a8f-c5980a3adc87")
 	)
 	(no_connect
-		(at 139.7 113.03)
-		(uuid "6f568b0e-2fbe-48ce-afc8-ea6969ec0f5c")
-	)
-	(no_connect
 		(at 175.26 97.79)
 		(uuid "70f180d2-5cfd-4d03-9455-d7dc2541ad5e")
 	)
@@ -5900,8 +5892,8 @@
 		(uuid "759c010d-a1ed-4590-b0fc-3c637f0e245e")
 	)
 	(no_connect
-		(at 139.7 123.19)
-		(uuid "7f15d6d8-f8ee-4a25-a08a-e241b27f4793")
+		(at 139.7 130.81)
+		(uuid "77dca42c-74ef-422f-9a00-acd69f4ab02f")
 	)
 	(no_connect
 		(at 139.7 102.87)
@@ -5934,6 +5926,10 @@
 	(no_connect
 		(at 139.7 125.73)
 		(uuid "e40e0335-8a1a-4663-9e14-44f655c18ab2")
+	)
+	(no_connect
+		(at 175.26 72.39)
+		(uuid "e86dca37-93f0-4623-b281-6479889b4440")
 	)
 	(no_connect
 		(at 139.7 138.43)
@@ -6319,6 +6315,16 @@
 	)
 	(wire
 		(pts
+			(xy 129.54 113.03) (xy 139.7 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2dc8d7e5-2038-4d72-a19d-404f4e6e4115")
+	)
+	(wire
+		(pts
 			(xy 182.88 100.33) (xy 175.26 100.33)
 		)
 		(stroke
@@ -6366,16 +6372,6 @@
 			(type default)
 		)
 		(uuid "319f48cc-f897-4cfe-a96c-28a94c550c4e")
-	)
-	(wire
-		(pts
-			(xy 184.15 72.39) (xy 175.26 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "31c2233f-983e-4083-b5e2-62fcd3f2bfbd")
 	)
 	(wire
 		(pts
@@ -6859,16 +6855,6 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 130.81) (xy 139.7 130.81)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6e641b11-5923-4a50-b858-01ee3872341a")
-	)
-	(wire
-		(pts
 			(xy 111.76 67.31) (xy 133.35 67.31)
 		)
 		(stroke
@@ -7006,16 +6992,6 @@
 			(type default)
 		)
 		(uuid "7b1d48eb-6621-4b4f-9371-bba9bea02ee7")
-	)
-	(wire
-		(pts
-			(xy 184.15 77.47) (xy 175.26 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7cf84b08-8494-4dbf-a655-0f7700e6e1e6")
 	)
 	(wire
 		(pts
@@ -7456,6 +7432,16 @@
 			(type default)
 		)
 		(uuid "ac841ad7-58b3-4f94-915f-4aa25b16047b")
+	)
+	(wire
+		(pts
+			(xy 130.81 123.19) (xy 139.7 123.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad9da30e-63bd-4044-9c0e-ed44e8779686")
 	)
 	(wire
 		(pts
@@ -8139,6 +8125,16 @@
 	)
 	(wire
 		(pts
+			(xy 130.81 120.65) (xy 139.7 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ecbd4bf0-181b-4d09-a59e-9501be42ab3a")
+	)
+	(wire
+		(pts
 			(xy 54.61 185.42) (xy 54.61 186.69)
 		)
 		(stroke
@@ -8367,16 +8363,6 @@
 		)
 		(uuid "1afbc415-d81f-46a3-8d7e-f9966b51394f")
 	)
-	(label "RGB"
-		(at 134.62 130.81 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1c561f3b-bb2f-49d9-80b9-1464483a04f6")
-	)
 	(label "CAN_RX"
 		(at 19.05 125.73 0)
 		(effects
@@ -8397,6 +8383,16 @@
 		)
 		(uuid "24ee1328-aa6e-4382-9469-050878c6ebef")
 	)
+	(label "XSHUT"
+		(at 130.81 113.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "269f3570-8cb3-4829-982f-25ea9d4d9c68")
+	)
 	(label "CANL"
 		(at 48.26 128.27 0)
 		(effects
@@ -8406,16 +8402,6 @@
 			(justify left bottom)
 		)
 		(uuid "28219c48-e91f-496f-9722-718dbc3c05a0")
-	)
-	(label "TOF_INT"
-		(at 184.15 72.39 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "38c209d0-bc5d-451b-900e-da5d637453e5")
 	)
 	(label "ILM"
 		(at 58.42 175.26 180)
@@ -8436,6 +8422,16 @@
 			(justify left bottom)
 		)
 		(uuid "41e0fb1b-f7ad-4753-a2a0-72eeb5e63b93")
+	)
+	(label "RGB"
+		(at 130.81 123.19 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "439cb6b4-e037-4af7-a871-6e316cd7223e")
 	)
 	(label "SCL"
 		(at 214.63 106.68 0)
@@ -8478,7 +8474,7 @@
 		(uuid "6856e2c9-2fcd-4138-8871-62c77b5b8093")
 	)
 	(label "SCL"
-		(at 134.62 115.57 0)
+		(at 130.81 115.57 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8588,7 +8584,7 @@
 		(uuid "bc2b4990-f07a-4c51-a692-1acf91625cf7")
 	)
 	(label "SDA"
-		(at 134.62 118.11 0)
+		(at 130.81 118.11 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8627,15 +8623,15 @@
 		)
 		(uuid "ea12c53c-173e-4a46-8c0b-9bc4c7bf03dd")
 	)
-	(label "XSHUT"
-		(at 184.15 77.47 180)
+	(label "TOF_INT"
+		(at 130.81 120.65 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
-		(uuid "f847ec19-edc3-4bc0-bd0d-4eea43f79b00")
+		(uuid "ebb78ca6-551b-4db6-a5c6-0c149ac1e2ac")
 	)
 	(label "RGB"
 		(at 16.51 50.8 0)
@@ -11771,6 +11767,86 @@
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
 					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 129.54 113.03 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "53dfdc15-7144-4b6a-a3b3-3c7ec655f2fe")
+		(property "Reference" "TP3"
+			(at 127.254 107.188 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 127 110.9979 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
+			(at 124.46 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 129.54 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "87355178-6568-4add-92d5-6c3e62dc872e")
+		)
+		(instances
+			(project "cnfx-dev-tof-1"
+				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
+					(reference "TP3")
 					(unit 1)
 				)
 			)
@@ -16527,7 +16603,7 @@
 		(dnp no)
 		(uuid "b758eafc-3ce1-448c-bf07-78bd7daea2ef")
 		(property "Reference" "R8"
-			(at 125.73 109.2199 0)
+			(at 124.968 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16538,7 +16614,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 125.73 111.7599 0)
+			(at 124.968 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17389,86 +17465,6 @@
 			(project "cnfx-dev-tof-1"
 				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
 					(reference "C2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 184.15 77.47 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cfdbb20d-7c61-4498-841d-a78c48f0f4ad")
-		(property "Reference" "TP3"
-			(at 186.69 80.7719 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 181.61 79.5021 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
-			(at 179.07 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 179.07 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 184.15 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d0b4fa4e-8a9b-40f8-b002-3fd7f2d23bf7")
-		)
-		(instances
-			(project "cnfx-dev-tof-1"
-				(path "/c9bacc37-7bb8-4e9d-a81a-c091fbc90c66"
-					(reference "TP3")
 					(unit 1)
 				)
 			)
