@@ -5876,12 +5876,12 @@
 		(uuid "4f1cb353-2938-46f2-b769-e359d5f8c1fb")
 	)
 	(no_connect
-		(at 139.7 90.17)
-		(uuid "580c744f-758b-4c9f-a230-fe588e5ea324")
-	)
-	(no_connect
 		(at 139.7 128.27)
 		(uuid "5f8bdb63-0a9c-47ce-9a8f-c5980a3adc87")
+	)
+	(no_connect
+		(at 139.7 120.65)
+		(uuid "6197244a-9448-4882-860d-909d639bc428")
 	)
 	(no_connect
 		(at 175.26 97.79)
@@ -8125,16 +8125,6 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 120.65) (xy 139.7 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ecbd4bf0-181b-4d09-a59e-9501be42ab3a")
-	)
-	(wire
-		(pts
 			(xy 54.61 185.42) (xy 54.61 186.69)
 		)
 		(stroke
@@ -8172,6 +8162,16 @@
 			(type default)
 		)
 		(uuid "ee9d2da6-719a-4c0f-8fe3-93fdbc574e6e")
+	)
+	(wire
+		(pts
+			(xy 133.35 90.17) (xy 139.7 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee9e65c0-ae95-4b3f-abd0-17c84a4a371a")
 	)
 	(wire
 		(pts
@@ -8493,6 +8493,16 @@
 		)
 		(uuid "757cbb8f-6ed9-47f4-9f7e-a7312d66d1d1")
 	)
+	(label "TOF_INT"
+		(at 133.35 90.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "77fe3af3-be8f-4241-aba9-262934e3f966")
+	)
 	(label "CAN_TX"
 		(at 182.88 102.87 180)
 		(effects
@@ -8622,16 +8632,6 @@
 			(justify left bottom)
 		)
 		(uuid "ea12c53c-173e-4a46-8c0b-9bc4c7bf03dd")
-	)
-	(label "TOF_INT"
-		(at 130.81 120.65 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "ebb78ca6-551b-4db6-a5c6-0c149ac1e2ac")
 	)
 	(label "RGB"
 		(at 16.51 50.8 0)
