@@ -13,11 +13,13 @@ Time of flight sensor 1 for the cnfx series
 
 ## Top preview
 
-<img width="1492" height="532" alt="image" src="https://github.com/user-attachments/assets/c9a6dbd5-4f15-4a1e-89b1-9c63f2d366dc" />
+![Board top preview](docs/preview_top.png)
 
 ## Preview 3d render
 
-<img width="1502" height="730" alt="image" src="https://github.com/user-attachments/assets/85bcc592-3b8e-4a1e-9025-9876c031a490" />
+![Board 3D preview](docs/preview_iso.png)
+
+![Board bottom preview](docs/preview_bottom.png)
 
 ## Pin definitions
 
