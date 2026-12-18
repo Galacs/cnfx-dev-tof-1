@@ -1,5 +1,7 @@
 # CNFX Dev ToF 1
 
+*2026-04-11 - 2026-04-12*
+
 Time of flight sensor 1 for the cnfx series
 
 ## IC List
@@ -10,6 +12,10 @@ Time of flight sensor 1 for the cnfx series
 - WS2812B (RGB addressable led)
 - TPS259472 (+5V input efuse)
 - VL53L0x (ToF ranging sensor)
+
+## Related repositories
+
+- [Valrobotik/cnfx-can](https://github.com/Valrobotik/cnfx-can) (shared CNFX CAN library)
 
 ## Top preview
 
